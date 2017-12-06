@@ -1,14 +1,19 @@
-Git 최초 설정
+### Git 최초 설정
+```
 ~/.gitconfig 파일: 특정 사용자에게만 적용되는 설정이다. git config --global 옵션으로 이 파일을 읽고 쓸 수 있다.
-
-사용자 정보
+```
+### 사용자 정보
+```
 $ git config --global user.name "Poorman"
 $ git config --global user.email darkq4@naver.com
-
-편집기
+```
+### 편집기
+```
 $ git config --global core.editor vim
+```
 
-Diff 도구
+### Diff 도구
+```
 $ git config --global merge.tool vimdiff
 
 설정 확인
@@ -37,7 +42,9 @@ core.bare=false
 core.logallrefupdates=true
 core.symlinks=false
 core.ignorecase=true
-
-특정 key값 확인
+```
+### 특정 key값 확인
+```
 $ git config user.name
 Poorman
+```
